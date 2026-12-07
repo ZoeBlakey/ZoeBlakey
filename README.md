@@ -1,7 +1,9 @@
 ## Hi there! I'm Zoe Blakey 👋
 
 <a href="https://www.linkedin.com/in/zoe-blakey/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+## 🏆 TryHackMe Achievements
 
+[![First Step Into SOC](https://img.shields.io/badge/TryHackMe-First%20Step%20Into%20SOC-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/zoe.blakey/badges/first-step-into-soc)
 
 I am a currently studying Cyber Security, working towards my NCFE Level 3 Diploma in Cyber Security developing my knowledge of cybersecurity principles, threat identification, vulnerabilities and security practices. I have an unwavering interest in technology and I am extremely passionate about working in this industry due to having an analytical brain that enjoys technical problem-solving, understanding how systems work and exploring the ways that technology can be secured.
 
