@@ -7,15 +7,21 @@ I am a currently studying Cyber Security, working towards my NCFE Level 3 Diplom
 
 My journey learning about the different roles in the technology industry has lead me to find my passion, which is cyber security. I am always looking to expand my knowledge in this area, which is why after achieving my NCFE I will be further enhancing my professional development by studying for the CompTIA Security+ exam.
 
-## 🔐 Practical Cybersecurity Projects
+## 🏆 TryHackMe Achievements
 
-### TryHackMe
+[![First Step Into SOC](https://img.shields.io/badge/TryHackMe-First_Step_Into_SOC-red?style=for-the-badge)](https://tryhackme.com/zoe.blakey/badges/first-step-into-soc)
 
-- [Phishing Analysis Fundamentals](https://github.com/ZoeBlakey/Phishing-Analysis-Fundamentals)
-  - Email header analysis
-  - Phishing identification
-  - Base64 decoding using CyberChef
-  - Email investigation
+[![7 Day Streak](https://img.shields.io/badge/TryHackMe-7_Day_Streak-green?style=for-the-badge)](https://tryhackme.com/zoe.blakey/badges/7-day-streak)
+
+[![Terminaled](https://img.shields.io/badge/TryHackMe-Terminaled-black?style=for-the-badge)](https://tryhackme.com/zoe.blakey/badges/terminaled)
+
+[![First 4 Rooms](https://img.shields.io/badge/TryHackMe-First_4_Rooms-blue?style=for-the-badge)](https://tryhackme.com/zoe.blakey/badges/first-4-rooms)
+
+[![3 Day Streak](https://img.shields.io/badge/TryHackMe-3_Day_Streak-green?style=for-the-badge)](https://tryhackme.com/zoe.blakey/badges/3-day-streak)
+
+[View my TryHackMe profile](https://tryhackme.com/p/zoe.blakey)
+
+
 
 ## Skills Learned
 
